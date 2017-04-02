@@ -1,4 +1,3 @@
-# OpenBike
 O projeto OpenBike, tem como objetivo incentivar e aumentar o uso de bicicletas, com o desenvolvimento de técnologias(`opensource` e `openhardware`) de baixo custo e fácil implementação. Como exemplo de nossas atividades, estamos desenvolvendo um sistema de compartilhamento de bicicletas gratuito, baseado em estações de gerenciamento de bicicletas e em um modulo universal de trancas para as bicicletas.
 
 ## OpenBike-UFPA
